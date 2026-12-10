@@ -1,0 +1,33 @@
+{
+  "formato": "9:16",
+  "fps": 30,
+  "salida": "final/A01/video.mp4",
+  "delogo": null,
+  "intro_impacto": [
+    {"clip": "clips/A01/t4.mp4", "entrada": 3.0, "dur": 2.0},
+    {"clip": "clips/A01/t2.mp4", "entrada": 1.0, "dur": 1.8},
+    {"clip": "clips/A01/t5.mp4", "entrada": 4.0, "dur": 2.2}
+  ],
+  "piezas": [
+    {"clip": "clips/A01/t1.mp4", "entrada": 0.0, "dur": 10.06, "vol_clip": 0.35},
+    {"clip": "clips/A01/t2.mp4", "entrada": 0.0, "dur": 9.96, "vol_clip": 0.35},
+    {"clip": "clips/A01/t3.mp4", "entrada": 0.0, "dur": 8.66, "vol_clip": 0.35},
+    {"clip": "clips/A01/t4.mp4", "entrada": 0.0, "dur": 9.02, "vol_clip": 0.35},
+    {"clip": "clips/A01/t5.mp4", "entrada": 0.0, "dur": 7.78, "vol_clip": 0.35, "fundido_negro": false}
+  ],
+  "voz_completa": "voces/A01.wav",
+  "voz_completa_retraso": 0.0,
+  "musica": {"archivo": "musica/pista-libre.mp3", "volumen": 0.22},
+  "marca_agua": {"imagen": "marca/logo.png", "ancho": 180, "x": "W-w-40", "y": "60", "opacidad": 0.9, "todo_el_video": true},
+  "subtitulos": "subtitulos/A01.srt",
+  "miniatura": "final/A01/miniatura.jpg",
+  "conservar_piezas": false,
+  "sobrescribir": false,
+
+  "_notas": [
+    "Dos formas de poner la voz: (1) voz_completa = una pista para todo el video (reels); (2) 'voz' dentro de cada pieza, con 'voz_retraso' en segundos (videos largos por tomas).",
+    "dur de cada pieza = tiempos reales de la voz medidos para esa toma (tabla TIEMPOS). Así la imagen cambia cuando cambia la frase.",
+    "delogo: tapa la chispa de Vids. En 16:9 se midió x=1693:y=853:w=99:h=99; en 9:16 está por verificar. null = no tapar.",
+    "Borra las claves que no uses (por ejemplo subtitulos o musica). Las rutas son relativas a la carpeta del proyecto."
+  ]
+}
