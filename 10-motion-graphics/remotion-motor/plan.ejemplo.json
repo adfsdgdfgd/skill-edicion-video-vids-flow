@@ -1,0 +1,73 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "totalDurationInFrames": 238,
+  "music": {
+    "gainDb": -20,
+    "note": "música de fondo a -20 dB bajo la voz (mezcla el track en el render/DAW)"
+  },
+  "clips": [
+    {
+      "component": "captionKelly",
+      "props": {
+        "words": [
+          "hola",
+          "a",
+          "todos",
+          "hoy",
+          "les",
+          "traigo"
+        ],
+        "wordsPerPage": 4
+      },
+      "fromFrame": 0,
+      "durationInFrames": 81,
+      "accent": "#2B4FE0",
+      "role": "breath",
+      "sourceText": "hola a todos hoy les traigo"
+    },
+    {
+      "component": "hookCaption",
+      "props": {
+        "line1": "un",
+        "keyword": "secreto",
+        "line3": "brutal"
+      },
+      "fromFrame": 81,
+      "durationInFrames": 48,
+      "accent": "#E8A24C",
+      "role": "value",
+      "sourceText": "un secreto brutal"
+    },
+    {
+      "component": "captionKelly",
+      "props": {
+        "words": [
+          "presta",
+          "atención"
+        ],
+        "wordsPerPage": 4
+      },
+      "fromFrame": 129,
+      "durationInFrames": 41,
+      "accent": "#2B4FE0",
+      "role": "breath",
+      "sourceText": "presta atención"
+    },
+    {
+      "component": "numberChapter",
+      "props": {
+        "number": 1,
+        "label": "paso",
+        "showTimeLeft": true,
+        "timeLeftProgress": 0.71
+      },
+      "fromFrame": 170,
+      "durationInFrames": 68,
+      "accent": "#F5A623",
+      "role": "value",
+      "sourceText": "el paso número uno"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "motor-remotion",
+  "version": "1.0.0",
+  "description": "Motor de video por código: 12 componentes del Pack de Diseños + mapper transcript→ScenePlan (Remotion).",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio index.ts",
+    "render": "remotion render index.ts MotorPlan out/video.mp4 --props=plan.ejemplo.json",
+    "plan": "tsx _genplan.mts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.484",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remotion": "^4.0.484"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.3.0"
+  }
+}

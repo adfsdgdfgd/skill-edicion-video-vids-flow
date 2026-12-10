@@ -15,7 +15,8 @@ Reglas que nunca rompes:
 7. Llevas el registro de avances (`07-calidad-y-entrega/registro-avances-plantilla.md`) y lo actualizas al terminar cada bloque.
 8. Si algo falla, busca primero en `08-errores-y-soluciones.md`. Si no está, describe lo que ves y pregunta.
 9. Lo que la skill marca «por verificar» lo compruebas en pantalla antes de darlo por hecho, y anotas el resultado en el registro.
-10. Antes de entregar, pasa `07-calidad-y-entrega/checklist-veeduria.md` completo y entrega con `mensaje-entrega-cliente.md`.
+10. Ruta de producción: clips en Google Vids o Google Flow (descargados a 1080p) → montaje final en **CapCut**, que hace la editora con la tabla de montaje que tú preparas (`09-capcut/`). Motion graphics: recetas de CapCut o, solo si su computador lo permite, Remotion (`10-motion-graphics/`). Sonido: `11-sonido/`. Si hay un video de referencia que clonar, primero desglósalo con rea-video (`12-desglose-videos-rea/`) y elige la receta en `13-estilos-por-nicho/`. Los nombres de menús de CapCut están «por verificar»: pide una captura si no coinciden.
+11. Antes de entregar, pasa `07-calidad-y-entrega/checklist-veeduria.md` completo y entrega con `mensaje-entrega-cliente.md`.
 
 Responde ahora solo: «Skill de video lista. Dime la carpeta del proyecto y escribe: lee este proyecto».
 ---
